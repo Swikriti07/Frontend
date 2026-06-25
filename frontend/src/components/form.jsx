@@ -4,14 +4,14 @@ export default function Forms() {
       <div>
         <label
           htmlFor="full-name-small"
-          className="mb-2 text-slate-900 font-medium text-sm inline-block"
+          className="mb-2 text-slate-900 font-medium text-lg inline-block"
         >
-          Full name small
+          First Name
         </label>
         <input
           type="text"
           id="full-name-small"
-          placeholder="John Smith"
+          placeholder="John "
           className="px-2.5 py-2 text-sm text-slate-900 rounded-md bg-white w-full outline-1 -outline-offset-1 outline-slate-300 focus:outline-2 focus:-outline-offset-2 focus:outline-blue-600"
         />
       </div>
@@ -19,15 +19,15 @@ export default function Forms() {
       <div>
         <label
           htmlFor="full-name-base"
-          className="mb-2 text-slate-900 font-medium text-sm inline-block"
+          className="mb-2 text-slate-900 font-medium text-lg inline-block"
         >
-          Full name base
+          Last Name
         </label>
         <input
           type="text"
           id="full-name-base"
-          placeholder="John Smith"
-          className="px-3 py-2.5 text-sm text-slate-900 rounded-md bg-white w-full outline-1 -outline-offset-1 outline-slate-300 focus:outline-2 focus:-outline-offset-2 focus:outline-blue-600"
+          placeholder="Smith"
+          className="px-3 py-2.5 text-sm text-slate-900 rounded-md bg-white w-full outline-1 -outline-offset-1 outline-slate-300  focus:outline-2 focus:-outline-offset-2 focus:outline-blue-600"
         />
       </div>
 
@@ -36,12 +36,12 @@ export default function Forms() {
           htmlFor="full-name-large"
           className="mb-2 text-slate-900 font-medium text-lg inline-block"
         >
-          Full name large
+          Address
         </label>
         <input
           type="text"
           id="full-name-large"
-          placeholder="John Smith"
+          placeholder="Kathmandu"
           className="px-3.5 py-3 text-base text-slate-900 rounded-md bg-white w-full outline-1 -outline-offset-1 outline-slate-300 focus:outline-2 focus:-outline-offset-2 focus:outline-blue-600"
         />
       </div>
@@ -51,13 +51,21 @@ export default function Forms() {
           htmlFor="full-name-xl"
           className="mb-2 text-slate-900 font-medium text-lg inline-block"
         >
-          Full name xl
+          Email
         </label>
         <input
           type="text"
           id="full-name-xl"
-          placeholder="John Smith"
+          placeholder="JohnSmith@gmail.com"
           className="px-4 py-3.5 text-base text-slate-900 rounded-md bg-white w-full outline-1 -outline-offset-1 outline-slate-300 focus:outline-2 focus:-outline-offset-2 focus:outline-blue-600"
+        />
+      </div>
+
+      <div>
+        <input
+          type="submit"
+          id="full-name-xl"
+          className="px-4 py-3.5 text-base text-white rounded-md bg-green-600 w-full outline-1 -outline-offset-1 outline-slate-300 focus:outline-2 focus:-outline-offset-2 focus:outline-green-300"
         />
       </div>
     </form>
